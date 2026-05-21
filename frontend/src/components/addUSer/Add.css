@@ -1,0 +1,41 @@
+.addUser{
+    width: 25%;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    margin:50px auto;
+    padding:50px;
+}
+
+.addUser .inputGroup{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+.addUser .inputGroup label{
+    margin-bottom: 5px;
+}
+
+
+.addUser .inputGroup input{
+    padding: 10px;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+.addUserForm{
+    margin-top  : 20px;
+
+}
+.addUserForm button{
+    padding: 15px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    font-weight: 500;
+    font-size: 20px;
+}
